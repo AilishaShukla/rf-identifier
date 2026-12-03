@@ -9,3 +9,6 @@ venv/
 data/
 *.npy
 *.sigmf-data
+
+# Local dev notes (not part of the repo)
+DEV_NOTES.md
