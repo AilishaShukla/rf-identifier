@@ -35,5 +35,5 @@ phi0 = 2*pi * rand;
 x = (1 + mu * m) .* exp(1j * phi0);
 x = x / sqrt(mean(abs(x).^2));                 % unit RMS
 
-info = struct('class', "AM", 'fs', fs, 'mod_index', mu, 'phase0', phi0);
+info = struct('class', "AM", 'subclass', "AM", 'fs', fs, 'mod_index', mu, 'phase0', phi0);
 end

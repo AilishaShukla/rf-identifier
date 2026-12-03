@@ -41,6 +41,6 @@ phi0 = 2*pi * rand;
 phase = 2*pi * fdev * cumsum(m) / fs + phi0;
 x = exp(1j * phase);                           % already unit RMS
 
-info = struct('class', "FM", 'fs', fs, 'deviation_hz', fdev, ...
+info = struct('class', "FM", 'subclass', "FM", 'fs', fs, 'deviation_hz', fdev, ...
               'carson_bw_hz', carsonBW, 'phase0', phi0);
 end
